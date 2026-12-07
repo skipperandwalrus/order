@@ -111,7 +111,7 @@ const MEAS=['neck','chest','back','waist','collar','between','belly','leg'];
 const SLEEVES={};
 const RANGE={neck:[18,45],chest:[28,75],back:[20,60],waist:[20,65],collar:[4,25],between:[4,25],belly:[8,45],leg:[8,30]};
 const T={
-ru:{proto:'Прототип: заказ пока никуда не отправляется.',title:'Одежда, сшитая по вашей таксе',lead:'Сантиметр в руки — остальное за нами.',qtype:'Какая у вас такса?',std:'Стандартная',stdd:'обычно 7–12 кг',mini:'Мини',minid:'обычно до 5 кг, кроличьи тоже',unsure:'Не уверены? Не страшно — шьём всё равно по меркам.',dog:'Знакомимся',dname:'Кличка собаки',boy:'Мальчик',girl:'Девочка',sexh:'Мальчикам живот делаем короче',photo:'Покажете нам своего красавца?',photoh:'Фото по желанию — нам просто приятно',photoc:'Выбрать фото',model:'{n}, выбираем гардероб!',color:'Цвет',
+ru:{proto:'',sending:'Отправляем…',sendErr:'Не получилось отправить. Проверьте интернет и попробуйте ещё раз — или напишите нам в Instagram @skipperandwalrus.',title:'Одежда, сшитая по вашей таксе',lead:'Сантиметр в руки — остальное за нами.',qtype:'Какая у вас такса?',std:'Стандартная',stdd:'обычно 7–12 кг',mini:'Мини',minid:'обычно до 5 кг, кроличьи тоже',unsure:'Не уверены? Не страшно — шьём всё равно по меркам.',dog:'Знакомимся',dname:'Кличка собаки',boy:'Мальчик',girl:'Девочка',sexh:'Мальчикам живот делаем короче',photo:'Покажете нам своего красавца?',photoh:'Фото по желанию — нам просто приятно',photoc:'Выбрать фото',model:'{n}, выбираем гардероб!',color:'Цвет',
 xmas:'Красная флисовая кофта с белым воротником-стойкой',cocoa:'Шоколадная флисовая безрукавка',hood:'Худи с капюшоном, тёплый футер с начёсом',blue:'голубой',navy:'тёмно-синий',
 meas:'Мерки',tips:['Такса стоит — не сидит и не лежит','Лента прилегает, но не натянута','Нет ленты? Обмерьте верёвочкой, а её длину приложите к линейке'],
 neck:['Шея','Там, где лежит ошейник'],chest:['Грудь','Самое широкое место, сразу за передними лапами'],back:['Длина спины','От ошейника до основания хвоста'],waist:['Талия','Перед задними лапами'],collar:['От ошейника до лап','Спереди по груди, до передних лап'],between:['Между передними лапами','Расстояние по груди между лапами'],belly:['Длина живота','От передних лап до места, где должна заканчиваться вещь'],bellyb:'. У мальчиков — не доходя до «краника»',leg:['Обхват передней лапы','На самом верху, у подмышки'],
@@ -120,7 +120,7 @@ priceh:'Цена по вашим меркам, без доставки',multi:'�
 thx:'Капитан Шкипер принял заказ!',thxd:'Мерки {n} уже в мастерской.',anna:'',yours:'Ваш заказ',
 e:{type:'Выберите, какая у вас такса',name:'Напишите кличку',sex:'Отметьте: мальчик или девочка',model:'Выберите хотя бы одну модель',color:'Выберите цвет худи',meas:'Заполните все мерки и вес',owner:'Напишите ваше имя',contact:'Нужен хотя бы один способ связи',deliv:'Выберите, как получить заказ',pay:'Выберите способ оплаты',consent:'Отметьте согласие'},
 k:{type:'Такса',sex:'Пол',model:'Модель',pay:'Оплата',deliv:'Доставка',contact:'Контакт'}},
-lv:{proto:'Prototips: pasūtījums vēl netiek nosūtīts.',title:'Apģērbs, šūts tieši jūsu taksim',lead:'Centimetru lenti rokā — pārējo izdarīsim mēs.',qtype:'Kāds ir jūsu taksis?',std:'Standarta',stdd:'parasti 7–12 kg',mini:'Mini',minid:'parasti līdz 5 kg, arī trusīšu takši',unsure:'Neesat droši? Nekas — šujam tāpat pēc izmēriem.',dog:'Iepazīsimies',dname:'Suņa vārds',boy:'Puika',girl:'Meitene',sexh:'Puikām vēderu šujam īsāku',photo:'Parādīsiet mums savu skaistuli?',photoh:'Foto pēc vēlēšanās — mums vienkārši patīk',photoc:'Izvēlēties foto',model:'{n}, izvēlamies garderobi!',color:'Krāsa',
+lv:{proto:'',sending:'Sūtām…',sendErr:'Neizdevās nosūtīt. Pārbaudiet internetu un mēģiniet vēlreiz — vai rakstiet mums Instagram @skipperandwalrus.',title:'Apģērbs, šūts tieši jūsu taksim',lead:'Centimetru lenti rokā — pārējo izdarīsim mēs.',qtype:'Kāds ir jūsu taksis?',std:'Standarta',stdd:'parasti 7–12 kg',mini:'Mini',minid:'parasti līdz 5 kg, arī trusīšu takši',unsure:'Neesat droši? Nekas — šujam tāpat pēc izmēriem.',dog:'Iepazīsimies',dname:'Suņa vārds',boy:'Puika',girl:'Meitene',sexh:'Puikām vēderu šujam īsāku',photo:'Parādīsiet mums savu skaistuli?',photoh:'Foto pēc vēlēšanās — mums vienkārši patīk',photoc:'Izvēlēties foto',model:'{n}, izvēlamies garderobi!',color:'Krāsa',
 xmas:'Sarkana flīsa jaka ar baltu stāvapkakli',cocoa:'Šokolādes krāsas flīsa veste',hood:'Hūdijs ar kapuci no silta trikotāža ar plūksnu',blue:'gaiši zils',navy:'tumši zils',
 meas:'Izmēri',tips:['Taksis stāv — nesēž un neguļ','Lente pieguļ, bet nav nostiepta','Nav lentes? Apmēriet ar aukliņu un tās garumu pielieciet pie lineāla'],
 neck:['Kakls','Tur, kur atrodas kaklasiksna'],chest:['Krūtis','Platākā vieta, tieši aiz priekškājām'],back:['Muguras garums','No kaklasiksnas līdz astes pamatnei'],waist:['Viduklis','Pirms pakaļkājām'],collar:['No kaklasiksnas līdz kājām','Priekšā pa krūtīm līdz priekškājām'],between:['Starp priekškājām','Attālums pa krūtīm starp kājām'],belly:['Vēdera garums','No priekškājām līdz vietai, kur apģērbam jābeidzas'],bellyb:'. Puikām — līdz «krāniņam»',leg:['Priekškājas apkārtmērs','Pašā augšā, pie paduses'],
@@ -129,7 +129,7 @@ priceh:'Cena pēc jūsu izmēriem, bez piegādes',multi:'Var izvēlēties vairā
 thx:'Kapteinis Skipers pasūtījumu pieņēma!',thxd:'{n} izmēri jau ir darbnīcā.',anna:'',yours:'Jūsu pasūtījums',
 e:{type:'Izvēlieties, kāds ir jūsu taksis',name:'Ierakstiet suņa vārdu',sex:'Atzīmējiet: puika vai meitene',model:'Izvēlieties vismaz vienu modeli',color:'Izvēlieties hūdija krāsu',meas:'Aizpildiet visus izmērus un svaru',owner:'Ierakstiet savu vārdu',contact:'Vajag vismaz vienu saziņas veidu',deliv:'Izvēlieties saņemšanas veidu',pay:'Izvēlieties apmaksas veidu',consent:'Atzīmējiet piekrišanu'},
 k:{type:'Taksis',sex:'Dzimums',model:'Modelis',pay:'Apmaksa',deliv:'Piegāde',contact:'Kontakts'}},
-en:{proto:'Prototype: the order is not sent anywhere yet.',title:'Clothes made for your dachshund',lead:'Grab a tape measure — we’ll do the rest.',qtype:'What kind of dachshund?',std:'Standard',stdd:'usually 7–12 kg',mini:'Mini',minid:'usually up to 5 kg, rabbit size too',unsure:'Not sure? No problem — we sew to measurements anyway.',dog:'Nice to meet you',dname:'Dog’s name',boy:'Boy',girl:'Girl',sexh:'For boys we make the belly shorter',photo:'Want to show us your dog?',photoh:'Photo is optional — we just love seeing them',photoc:'Choose a photo',model:'Picking {n}’s wardrobe',color:'Colour',
+en:{proto:'',sending:'Sending…',sendErr:'Couldn’t send. Check your connection and try again — or message us on Instagram @skipperandwalrus.',title:'Clothes made for your dachshund',lead:'Grab a tape measure — we’ll do the rest.',qtype:'What kind of dachshund?',std:'Standard',stdd:'usually 7–12 kg',mini:'Mini',minid:'usually up to 5 kg, rabbit size too',unsure:'Not sure? No problem — we sew to measurements anyway.',dog:'Nice to meet you',dname:'Dog’s name',boy:'Boy',girl:'Girl',sexh:'For boys we make the belly shorter',photo:'Want to show us your dog?',photoh:'Photo is optional — we just love seeing them',photoc:'Choose a photo',model:'Picking {n}’s wardrobe',color:'Colour',
 xmas:'Red fleece jumper with a white stand-up collar',cocoa:'Chocolate fleece vest',hood:'Hoodie, warm brushed-back jersey',blue:'light blue',navy:'navy',
 meas:'Measurements',tips:['Your dog is standing — not sitting or lying','The tape lies flat but isn’t pulled tight','No tape? Measure with a string, then lay it along a ruler'],
 neck:['Neck','Where the collar sits'],chest:['Chest','The widest part, just behind the front legs'],back:['Back length','From the collar to the base of the tail'],waist:['Waist','Just in front of the back legs'],collar:['Collar to legs','Down the front of the chest to the front legs'],between:['Between front legs','Across the chest, between the legs'],belly:['Belly length','From the front legs to where the garment should end'],bellyb:'. For boys — stop short of the “tap”',leg:['Front leg','Around the very top, at the armpit'],
@@ -142,7 +142,7 @@ const CFG=window.SW_CONFIG||{models:[]};
 const MODELS=CFG.models.filter(m=>m.active!==false).map(m=>{SLEEVES[m.id]=!!m.sleeves;for(const l of ['ru','lv','en']){T[l][m.id]=(m.desc||{})[l]||'';(m.colors||[]).forEach(c=>{T[l][c.id]=(c.name||{})[l]||c.id})}return{id:m.id,name:m.name,price:m.price,photo:m.photo,c:(m.colors||[]).map(c=>[c.id,c.hex,c.photo||m.photo])}});
 const mph=m=>{const sel=m.c.filter(c=>S.hc[c[0]]);return sel.length===1?sel[0][2]:m.photo};
 const RU=T.ru;
-let S={lang:'ru',step:0,type:null,name:'',sex:null,photo:null,model:null,color:null,unit:'cm',wunit:'kg',m:{},weight:'',owner:'',phone:'+371 ',ig:'',fb:'',email:'',deliv:null,pako:'',comm:'',pay:null,picks:{},hc:{},consent:false};
+let S={lang:'ru',step:0,type:null,name:'',sex:null,photo:null,model:null,color:null,unit:'cm',wunit:'kg',m:{},weight:'',owner:'',phone:'+371 ',ig:'',fb:'',email:'',deliv:null,pako:'',comm:'',pay:null,picks:{},hc:{},website:'',consent:false};
 try{const d=JSON.parse(localStorage.getItem('sw-order')||'null');if(d)S={...S,...d,photo:null,step:Math.min(d.step||0,5)}}catch(e){}
 const app=document.getElementById('app'),nb=document.getElementById('next'),bb=document.getElementById('back');
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -172,7 +172,7 @@ function renderLangs(){document.getElementById('langs').innerHTML=['lv','ru','en
 const P=a=>a?'true':'false';
 
 function render(){
- const L=t();renderLangs();document.getElementById('proto').textContent=L.proto;
+ const L=t();renderLangs();const pr=document.getElementById('proto');pr.textContent=L.proto;pr.hidden=!L.proto;
  document.getElementById('prog').style.width=(S.step/6*100)+'%';
  bb.hidden=S.step===0||S.step===6;bb.textContent=L.backb;
  nb.textContent=S.step===5?L.send:S.step===6?L.again:L.next;
@@ -191,6 +191,7 @@ function render(){
   <div class="m"><h3 style="margin-top:0"><label for="m-weight">${L.weight}</label></h3><div class="row"><input inputmode="decimal" id="m-weight" data-f="weight" value="${esc(S.weight)}" placeholder="0"><div class="seg">${['kg','lb'].map(u=>`<button data-wunit="${u}" aria-pressed="${P(S.wunit===u)}">${u==='kg'&&S.lang==='ru'?'кг':u}</button>`).join('')}</div></div></div>`;
  if(S.step===4)h=`<h2>${L.contacts}</h2><div class="field"><label for="f-owner">${L.owner}</label><input type="text" id="f-owner" data-f="owner" value="${esc(S.owner)}" autocomplete="name"></div>
   <p class="hint" style="margin-bottom:-6px">${L.onec}</p>
+  <input id="f-web" data-f="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
   <div class="field"><label for="f-phone">${L.phone}</label><input type="tel" id="f-phone" data-f="phone" value="${esc(S.phone)}" autocomplete="tel"></div>
   <div class="field"><label for="f-ig">Instagram</label><input type="text" id="f-ig" data-f="ig" value="${esc(S.ig)}" placeholder="@"></div>
   <div class="field"><label for="f-fb">Facebook</label><input type="text" id="f-fb" data-f="fb" value="${esc(S.fb)}"></div>
@@ -201,7 +202,7 @@ function render(){
   <dl class="sum" style="margin-top:18px">${row(L.total,'€'+total())}</dl>
   ${note()?`<p class="note">${note()}</p>`:''}
   <label class="chk"><input type="checkbox" id="f-consent" ${S.consent?'checked':''}><span>${L.consent}</span></label>`}
- if(S.step===6)h=`<div class="thanks">${dog('back',340)}<h2 style="margin-top:14px">${L.thx}</h2><p class="lead">${esc(L.thxd.replace('{n}',S.name))} ${note()}</p></div><p class="lbl">${L.yours}</p><dl class="sum">${sumRows()}${row(L.k.deliv,S.deliv==='veni'?L.veni:L.pick+' '+L.pickd)}${row(L.k.pay,S.pay==='cash'?L.cash:L.trans)}${row(L.total,'€'+total())}</dl><details style="margin-top:24px"><summary class="hint">Прототип: так заказ придёт в мастерскую (покупатель этого не увидит)</summary><pre>${esc(annaText())}</pre></details>`;
+ if(S.step===6)h=`<div class="thanks">${dog('back',340)}<h2 style="margin-top:14px">${L.thx}</h2><p class="lead">${esc(L.thxd.replace('{n}',S.name))} ${note()}</p></div><p class="lbl">${L.yours}</p><dl class="sum">${sumRows()}${row(L.k.deliv,S.deliv==='veni'?L.veni:L.pick+' '+L.pickd)}${row(L.k.pay,S.pay==='cash'?L.cash:L.trans)}${row(L.total,'€'+total())}</dl>`;
  app.innerHTML=h+'<p class="err" id="err"></p>';
  if(S.step===3)measList().forEach(check);
  save();
@@ -227,7 +228,20 @@ function valid(){const E=t().e;const s=S.step;
  if(s===3&&(measList().some(k=>!(num(S.m[k])>0))||!(num(S.weight)>0)))return E.meas;
  if(s===4){if(!S.owner.trim())return E.owner;if(!(S.phone.replace(/[^0-9]/g,'').length>6||S.ig.trim()||S.fb.trim()||S.email.trim()))return E.contact}
  if(s===5){if(!S.deliv)return E.deliv;if(!S.pay)return E.pay;if(!S.consent)return E.consent}return ''}
-function go(d){if(d>0){const e=valid();if(e){document.getElementById('err').textContent=e;return}}
+let sending=false;
+const payload=()=>({lang:S.lang.toUpperCase(),name:S.name.trim(),sex:S.sex==='boy'?'мальчик':'девочка',type:S.type==='std'?'стандартная':'мини',
+ items:items().map(i=>i.m.name+(i.col?' — '+RU[i.col]:'')+' · €'+i.m.price).join('\n'),itemsShort:items().map(i=>i.m.name+(i.col?' '+RU[i.col]:'')).join(', '),total:total(),
+ delivery:S.deliv==='veni'?'Пакомат Venipak (+€2)':'Самовывоз, Рига',payment:S.pay==='cash'?'Наличными':'Переводом',
+ owner:S.owner.trim(),phone:S.phone.replace(/[^0-9]/g,'').length>6?S.phone.trim():'',ig:S.ig.trim(),fb:S.fb.trim(),email:S.email.trim(),
+ weightKg:S.wunit==='lb'?Math.round(num(S.weight)*0.4536*10)/10:num(S.weight),meas:Object.fromEntries(measList().map(k=>[k,toCm(S.m[k])])),
+ photo:S.photo||'',text:annaText(),website:S.website||''});
+async function send(){if(sending)return;sending=true;nb.disabled=true;nb.textContent=t().sending;document.getElementById('err').textContent='';
+ try{if(!CFG.endpoint)throw new Error('no endpoint');
+  await fetch(CFG.endpoint,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload())});
+  S.step=6;render();scrollTo(0,0)}
+ catch(e){document.getElementById('err').textContent=t().sendErr}
+ finally{sending=false;nb.disabled=false;if(S.step!==6)nb.textContent=t().send}}
+function go(d){if(d>0){const e=valid();if(e){document.getElementById('err').textContent=e;return}if(S.step===5){send();return}}
  if(S.step===6){const l=S.lang;S={...S,step:0,type:null,name:'',sex:null,photo:null,model:null,color:null,m:{},weight:'',picks:{},hc:{},deliv:null,pay:null,consent:false,lang:l};render();scrollTo(0,0);return}
  S.step=Math.max(0,Math.min(6,S.step+d));render();scrollTo(0,0)}
 nb.addEventListener('click',()=>go(1));bb.addEventListener('click',()=>go(-1));
@@ -241,7 +255,7 @@ app.addEventListener('click',e=>{const b=e.target.closest('[data-set],[data-unit
  const y=scrollY;render();scrollTo(0,y)});
 app.addEventListener('input',e=>{const el=e.target;if(el.dataset.f)S[el.dataset.f]=el.value;if(el.dataset.m){S.m[el.dataset.m]=el.value;check(el.dataset.m)}if(el.id==='f-consent')S.consent=el.checked;save()});
 app.addEventListener('change',e=>{if(e.target.id==='f-consent'){S.consent=e.target.checked;save()}
- if(e.target.id==='f-photo'&&e.target.files[0]){const r=new FileReader();r.onload=()=>{S.photo=r.result;render()};r.readAsDataURL(e.target.files[0])}});
+ if(e.target.id==='f-photo'&&e.target.files[0]){const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const k=Math.min(1,1200/Math.max(im.width,im.height));const c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);S.photo=c.toDataURL('image/jpeg',0.82);render()};im.onerror=()=>{S.photo=null;render()};im.src=r.result};r.readAsDataURL(e.target.files[0])}});
 render();
 }
 </script>

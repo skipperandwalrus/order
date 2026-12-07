@@ -13,7 +13,7 @@
 
 window.SW_CONFIG = {
   // Адрес приёмника заказов (Google-таблица). Заполняется при подключении отправки.
-  endpoint: "",
+  endpoint: "https://script.google.com/macros/s/AKfycbyyw3Dyf0gaA3m03qSq0sBF_4E3Hh-NmvEt0AH1dbJFct2YIl5XyW5nnNj-7rcTvA4IuA/exec",
 
   models: [
     {
