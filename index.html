@@ -217,7 +217,7 @@ const num=v=>parseFloat(String(v).replace(',','.'));
 const toCm=v=>S.unit==='in'?Math.round(num(v)*2.54*10)/10:num(v);
 function check(k){const w=document.getElementById('w-'+k);if(!w)return;const v=num(S.m[k]);const [a,b]=RANGE[k];w.textContent=(v&&(toCm(v)<a||toCm(v)>b))?`${t().warn} ${S.unit==='cm'?'см':'in'}?`:''}
 function annaText(){const c=[S.phone.trim().length>5?'тел. '+S.phone.trim():'',S.ig&&'IG '+S.ig,S.fb&&'FB '+S.fb,S.email].filter(Boolean).join(' · ');
- return `НОВЫЙ ЗАКАЗ ПО МЕРКАМ\n${items().map(i=>'• '+i.m.name+(i.col?' — '+RU[i.col]:'')+' · €'+i.m.price).join('\n')}\n\n${S.name} · ${S.sex==='boy'?'мальчик':'девочка'} · ${S.type==='std'?'стандартная':'мини'} такса\nВес: ${S.weight} ${S.wunit}${S.wunit==='lb'?' ('+Math.round(num(S.weight)*0.4536*10)/10+' кг)':''}\n\n`+
+ return `НОВЫЙ ЗАКАЗ ПО МЕРКАМ\n${items().map(i=>'• '+i.m.name+(i.col?' — '+RU[i.col]:'')+' · €'+i.m.price).join('\n')}\n\n${S.name} · ${S.sex==='boy'?'мальчик':'девочка'} · ${S.type==='std'?'стандартная':'мини'} такса\nВес: ${S.weight} ${S.wunit==='kg'?'кг':'lb'}${S.wunit==='lb'?' ('+Math.round(num(S.weight)*0.4536*10)/10+' кг)':''}\n\n`+
  measList().map(k=>`${RU[k][0]}: ${toCm(S.m[k])} см${S.unit==='in'?' ('+S.m[k]+' in)':''}`).join('\n')+
  `\n\nВладелец: ${S.owner}\n${c}\nПолучение: ${S.deliv==='veni'?'пакомат Venipak (+€2), адрес уточнить':'самовывоз в Риге'}\nОплата: ${S.pay==='cash'?'наличными':'переводом'}\nИТОГО: €${total()}\nЯзык анкеты: ${S.lang.toUpperCase()}${S.photo?'\nФото: приложено':''}`}
 
