@@ -147,7 +147,7 @@ try{const d=JSON.parse(localStorage.getItem('sw-order')||'null');if(d)S={...S,..
 const app=document.getElementById('app'),nb=document.getElementById('next'),bb=document.getElementById('back');
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const t=()=>T[S.lang];
-const save=()=>{try{const{photo,...r}=S;localStorage.setItem('sw-order',JSON.stringify(r))}catch(e){}};
+const save=()=>{if(S.step===6)return;try{const{photo,...r}=S;localStorage.setItem('sw-order',JSON.stringify(r))}catch(e){}};
 const items=()=>MODELS.filter(m=>S.picks[m.id]).flatMap(m=>m.c.length>1?m.c.filter(c=>S.hc[c[0]]).map(c=>({m,col:c[0]})):[{m,col:null}]);
 const measList=()=>MEAS.filter(k=>k!=='leg'||MODELS.some(m=>S.picks[m.id]&&SLEEVES[m.id]));
 
@@ -238,6 +238,7 @@ const payload=()=>({lang:S.lang.toUpperCase(),name:S.name.trim(),sex:S.sex==='bo
 async function send(){if(sending)return;sending=true;nb.disabled=true;nb.textContent=t().sending;document.getElementById('err').textContent='';
  try{if(!CFG.endpoint)throw new Error('no endpoint');
   await fetch(CFG.endpoint,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload())});
+  try{localStorage.removeItem('sw-order')}catch(e){}
   S.step=6;render();scrollTo(0,0)}
  catch(e){document.getElementById('err').textContent=t().sendErr}
  finally{sending=false;nb.disabled=false;if(S.step!==6)nb.textContent=t().send}}
